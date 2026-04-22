@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+
+
+{% block content %}
+<h2>Inventario</h2>
+    {% extends 'base.html' %}
+
+{% block content %}
+<h2>Inventario</h2>
+
+<a href="/create">Nuevo registro</a>
+<table>
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Categoria</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>Editar</th>
+            <th>Eliminar</th>
+            
+        </tr>
+    </thead>
+    <tbody>
+        {% for item in productos %}
+        <tr>
+            <td>{{ item.id }}</td>
+            <td>{{ item.nombre }}</td>
+            <td>{{ item.categoria }}</td>
+            <td>{{ item.precio }}</td>
+            <td>{{ item.stock }}</td>
+            <td><a href="/edit/{{ item.id }}">Editar</a></td>
+            <td><a href="/delete/{{ item.id }}">Eliminar</a></td>
+            
+        </tr>
+        {% endfor %}
+
+</table>
+
+{% endblock %}
