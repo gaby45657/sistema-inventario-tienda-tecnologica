@@ -109,7 +109,22 @@ def update():
 
     return redirect("/")
 
+# Ruta para borrar un producto
+@app.route("/delete/<int:id>")
+def delete(id):
+    conn = sqlite3.connect("Inventario.db")
+    cursor = conn.cursor()
 
+    cursor.execute(
+        """
+        DELETE FROM productos WHERE id = ?
+        """,
+        (id,))
+
+    conn.commit()
+    conn.close()
+
+    return redirect("/")
 
 
 
