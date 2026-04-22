@@ -1,0 +1,158 @@
+/* ===== RESET BASICO ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== FONDO GENERAL ===== */
+body {
+    background-color: #eef2f6;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== HEADER / NAVBAR MODERNO ===== */
+.navbar-custom {
+    background: linear-gradient(90deg, #ffffff, #f4f6f7);
+    border-bottom: 1px solid #dcdfe6;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+/* sombra al hacer scroll */
+.navbar-custom.scrolled {
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #2c3e50 !important;
+    font-size: 1.4rem;
+}
+
+/* ===== TITULO ===== */
+.titulo-principal {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* ===== CONTENEDOR ===== */
+.container {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.05);
+}
+
+/* ===== TABLA ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.05);
+}
+
+/* ENCABEZADO */
+thead {
+    background: linear-gradient(90deg, #f4f6f7, #eaecee);
+}
+
+thead th {
+    color: #2c3e50;
+    font-weight: bold;
+    padding: 12px;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-bottom: 2px solid #dcdfe6;
+}
+
+/* FILAS */
+tbody td {
+    padding: 12px;
+    border-bottom: 1px solid #ecf0f1;
+    color: #34495e;
+}
+
+/* HOVER FILAS */
+tbody tr:hover {
+    background-color: #f9fbfd;
+    transition: 0.2s;
+}
+
+/* ===== BOTONES GENERALES ===== */
+a {
+    text-decoration: none;
+}
+
+/* BOTON NUEVO / PRINCIPAL (NARANJA) */
+.btn-success,
+a[href*="create"] {
+    background-color: #ff7a18;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.btn-success:hover,
+a[href*="create"]:hover {
+    background-color: #e65100;
+}
+
+/* BOTON EDITAR (NARANJA CLARO) */
+.btn-warning,
+a[href*="edit"] {
+    background-color: #ffa94d;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.btn-warning:hover,
+a[href*="edit"]:hover {
+    background-color: #ff8c00;
+}
+
+/* BOTON ELIMINAR (ROJO) */
+.btn-danger,
+a[href*="delete"] {
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.btn-danger:hover,
+a[href*="delete"]:hover {
+    background-color: #c0392b;
+}
+
+/* ===== INPUTS ===== */
+input, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ff7a18;
+    box-shadow: 0 0 4px rgba(255,122,24,0.4);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #7f8c8d;
+    text-align: center;
+}
