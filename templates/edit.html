@@ -2,9 +2,7 @@
 {% block content %}
 
 <h2>EDITAR PRODUCTO</h2>
-
 <form action="/update" method="POST">
-
     <!-- ID OCULTO -->
     <input type="hidden" name="id" value="{{ producto.id }}">
 
@@ -37,7 +35,6 @@
     </div>
 
     <button type="submit" class="btn btn-primary">Actualizar producto </button>
-
 </form>
 
 {% endblock%}

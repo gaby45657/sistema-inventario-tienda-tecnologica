@@ -29,7 +29,7 @@ body {
 .navbar-brand {
     font-weight: bold;
     color: #2c3e50 !important;
-    font-size: 1.4rem;
+    font-size: 60px;
 }
 
 /* ===== TITULO ===== */
@@ -155,4 +155,10 @@ footer {
     font-size: 14px;
     color: #7f8c8d;
     text-align: center;
+}
+
+/*carrusel*/
+.carousel img {
+    height: 250px;
+    object-fit: cover;
 }
